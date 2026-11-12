@@ -1,0 +1,1 @@
+import{d as t,u as s,a,o as c,b as _,_ as p}from"#entry";const i=t({__name:"404-page",setup(r){const n=s().site;return a({title:`404 - 找不到頁面 | ${n.name}`,meta:[{name:"robots",content:"noindex"}]}),(m,u)=>{const o=p;return c(),_(o)}}}),e={};typeof e=="function"&&e(i);export{i as default};
