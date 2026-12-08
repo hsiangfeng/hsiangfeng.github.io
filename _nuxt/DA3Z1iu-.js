@@ -1,0 +1,1 @@
+import{_ as c}from"./wI-jJnZN.js";import{o as s,c as r,r as n}from"#entry";const o={},e={},l={class:"prose-blockquote min-w-0 max-w-full"};function a(t,f){return s(),r("blockquote",l,[n(t.$slots,"default")])}typeof o=="function"&&o(e);const i=Object.assign(c(e,[["render",a]]),{__name:"ProseBlockquote"});export{i as default};
